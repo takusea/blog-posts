@@ -15,6 +15,12 @@ tags:
 
 基礎のフレームワークとして[SolidJS](https://www.solidjs.com/)、SSG用に[SolidStart](https://start.solidjs.com/)を使用しています。コードの管理はGitHub。
 
+:::info
+
+結局は[Astro](https://astro.build/)でのSSGに移行しました。詳しくは後々書くかも。
+
+:::
+
 ブログの記事作成はMarkdownで行い、[unified](https://unifiedjs.com/)（Remark/Rehype）とそのプラグイン群でHTMLに変換し表示しています。
 
 また、記事用のMarkdownは[Obsidian](https://obsidian.md/)で書いています。ObsidianにはgitのプラグインがあるのでそこからリポジトリにPushしています。その都合でGitのリポジトリは記事Markdown専用リポジトリと、SolidJSのコード用のリポジトリに分かれる構造になっています。
